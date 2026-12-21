@@ -1,166 +1,1152 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>جورج | Flutter Developer & Software Engineer</title>
-    <style>
-        :root {
-            --primary-color: #0284c7;
-            --dark-color: #1e293b;
-            --light-color: #f8fafc;
-            --gray-color: #64748b;
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>George Yehia Auop | IT Infrastructure Lead & Full-Stack / Mobile App Developer</title>
+  <meta name="description" content="Digital CV & Portfolio of George Yehia Auop (م. جورج يحيي) - IT Infrastructure & Systems Lead | Full-Stack & Mobile App Developer" />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Inter & Cairo (for clean Arabic typography support) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Cairo', 'sans-serif'],
+            arabic: ['Cairo', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              yellow: '#ca8a04',
+              yellowLight: '#eab308',
+              darkBg: '#111113',
+              darkCard: '#18181b',
+              lightBg: '#fafaf9',
+            }
+          }
         }
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-        body {
-            background-color: var(--light-color);
-            color: var(--dark-color);
-            line-height: 1.6;
-        }
-        header {
-            background: linear-gradient(135deg, #0284c7, #0369a1);
-            color: white;
-            padding: 80px 20px;
-            text-align: center;
-        }
-        header h1 {
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
-        header p {
-            font-size: 1.2rem;
-            opacity: 0.9;
-            margin-bottom: 20px;
-        }
-        .btn {
-            display: inline-block;
-            background: white;
-            color: var(--primary-color);
-            padding: 10px 25px;
-            border-radius: 5px;
-            text-decoration: none;
-            font-weight: bold;
-            transition: 0.3s;
-        }
-        .btn:hover {
-            background: #f1f5f9;
-        }
-        container {
-            max-width: 900px;
-            margin: auto;
-            padding: 40px 20px;
-        }
-        section {
-            background: white;
-            margin-bottom: 30px;
-            padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-        }
-        section h2 {
-            color: var(--primary-color);
-            margin-bottom: 15px;
-            border-bottom: 2px solid var(--light-color);
-            padding-bottom: 10px;
-        }
-        .skills-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            list-style: none;
-            margin-top: 15px;
-        }
-        .skills-list li {
-            background: #e0f2fe;
-            color: var(--primary-color);
-            padding: 8px 15px;
-            border-radius: 20px;
-            font-weight: bold;
-            font-size: 0.9rem;
-        }
-        .project-card {
-            border: 1px solid #e2e8f0;
-            padding: 15px;
-            border-radius: 8px;
-            margin-bottom: 15px;
-        }
-        .project-card h3 {
-            margin-bottom: 5px;
-            color: var(--dark-color);
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            color: var(--gray-color);
-            font-size: 0.9rem;
-        }
-    </style>
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #18181b;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #3f3f46;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #ca8a04;
+    }
+
+    /* Smooth Card Hover & Transitions */
+    .exec-card {
+      transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .exec-card:hover {
+      transform: translateY(-2px);
+    }
+
+    /* Executive Print Stylesheet (Clean White PDF Export) */
+    @media print {
+      @page {
+        margin: 12mm;
+        size: A4 portrait;
+      }
+      body {
+        background: #ffffff !important;
+        color: #111827 !important;
+        font-size: 11pt !important;
+        line-height: 1.45 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-only {
+        display: block !important;
+      }
+      .print-container {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .print-card {
+        background: #ffffff !important;
+        border: 1px solid #e5e7eb !important;
+        box-shadow: none !important;
+        color: #111827 !important;
+        break-inside: avoid;
+        margin-bottom: 12px !important;
+        padding: 14px !important;
+      }
+      .print-text-dark {
+        color: #111827 !important;
+      }
+      .print-text-muted {
+        color: #4b5563 !important;
+      }
+      .print-badge {
+        background: #f5f5f4 !important;
+        color: #111827 !important;
+        border: 1px solid #d6d3d1 !important;
+      }
+      .exp-details {
+        display: block !important;
+        max-height: none !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
 </head>
-<body>
+<body class="bg-[#fafaf9] text-zinc-900 dark:bg-[#111113] dark:text-zinc-100 font-sans antialiased selection:bg-yellow-500 selection:text-zinc-950 transition-colors duration-300">
 
-    <!-- الواجهة الرئيسية -->
-    <header>
-        <h1>أهلاً، أنا جورج</h1>
-        <p>مطور تطبيقات ومبرمج برمجيات (Flutter & Software Engineer)</p>
-        <a href="#contact" class="btn">تواصل معي</a>
-    </header>
+  <!-- Toast Notification Banner -->
+  <div id="toast-notification" class="fixed bottom-20 sm:bottom-6 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-3 px-5 py-3 rounded-xl bg-zinc-900 dark:bg-zinc-800 text-white border border-yellow-500/40 shadow-xl text-sm font-medium transition-all duration-300 no-print">
+    <i id="toast-icon" class="fa-solid fa-circle-check text-yellow-400 text-base"></i>
+    <span id="toast-message">Link copied to clipboard!</span>
+  </div>
 
-    <div style="max-width: 900px; margin: auto; padding: 20px;">
-        
-        <!-- قسم عني -->
-        <section>
-            <h2>عني</h2>
-            <p>مطور برمجيات بخبرة عملية في بناء وتطوير تطبيقات الموبايل باستخدام Flutter و Dart، بالإضافة إلى تصميم الواجهات وحل المشكلات البرمجية المختلفة لبناء تجارب مستخدم سلسة واحترافية.</p>
-        </section>
+  <!-- Top Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-[#fafaf9]/90 dark:bg-[#111113]/90 border-b border-stone-200 dark:border-zinc-800 no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <!-- Brand Monogram -->
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-lg bg-zinc-900 dark:bg-yellow-500 flex items-center justify-center text-white dark:text-zinc-950 font-extrabold text-sm tracking-wide shadow-sm group-hover:bg-yellow-700 dark:group-hover:bg-yellow-400 transition-colors">
+          GY
+        </div>
+        <div class="hidden sm:block">
+          <span class="font-bold text-sm tracking-tight block leading-none text-zinc-900 dark:text-white">George Yehia</span>
+          <span class="text-[11px] text-yellow-700 dark:text-yellow-400 font-medium">IT Lead &amp; App Developer</span>
+        </div>
+      </a>
 
-        <!-- قسم المهارات -->
-        <section>
-            <h2>المهارات التقنية</h2>
-            <ul class="skills-list">
-                <li>Flutter</li>
-                <li>Dart</li>
-                <li>Git & GitHub</li>
-                <li>VS Code & Android Studio</li>
-                <li>UI / UX Design</li>
-                <li>Database Management</li>
-            </ul>
-        </section>
+      <!-- Quick Section Links (Desktop) -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-zinc-600 dark:text-zinc-300">
+        <a href="#summary" class="hover:text-yellow-700 dark:hover:text-yellow-400 transition-colors">Summary</a>
+        <a href="#projects" class="hover:text-yellow-700 dark:hover:text-yellow-400 transition-colors">Projects</a>
+        <a href="#skills" class="hover:text-yellow-700 dark:hover:text-yellow-400 transition-colors">Skills Matrix</a>
+        <a href="#experience" class="hover:text-yellow-700 dark:hover:text-yellow-400 transition-colors">Experience</a>
+        <a href="#certifications" class="hover:text-yellow-700 dark:hover:text-yellow-400 transition-colors">Certifications</a>
+      </nav>
 
-        <!-- قسم المشاريع -->
-        <section>
-            <h2>أبرز المشاريع</h2>
-            
-            <div class="project-card">
-    <h3>تطبيق الموبايل (Flutter Mobile App)</h3>
-    <p>تطبيق تفاعلي متعدد الشاشات تم تطويره باستخدام Flutter و Dart، مع دمج قوائم تنقل مخصصة وروابط ويب، وإدارة جودة البناء عبر GitHub و Codemagic.</p>
-</div>
+      <!-- Top Utility Controls -->
+      <div class="flex items-center gap-2">
+        <!-- Share Button -->
+        <button onclick="shareCV()" title="Share CV Link via WhatsApp or Copy" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold bg-white hover:bg-stone-100 dark:bg-zinc-900 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-200 border border-stone-200 dark:border-zinc-700 transition-all">
+          <i class="fa-solid fa-share-nodes text-yellow-700 dark:text-yellow-400"></i>
+          <span>Share</span>
+        </button>
 
-            <div class="project-card">
-                <h3>اسم المشروع الثاني (نظام إدارة / برنامج)</h3>
-                <p>وصف مختصر للمشروع الثاني والمهام اللي بيقوم بيها.</p>
-            </div>
-        </section>
+        <!-- Print / PDF Export Button -->
+        <button onclick="window.print()" title="Download or Print Clean PDF Resume" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold bg-zinc-900 hover:bg-zinc-800 dark:bg-yellow-500 dark:hover:bg-yellow-400 text-white dark:text-zinc-950 shadow-sm transition-all">
+          <i class="fa-solid fa-file-pdf"></i>
+          <span class="hidden sm:inline">Download / Print PDF</span>
+          <span class="sm:hidden">PDF</span>
+        </button>
 
-        <!-- قسم التواصل -->
-        <section id="contact">
-            <h2>تواصل معي</h2>
-            <p>يسعدني تواصلك معي للتعاون في مشاريع جديدة أو فرص عمل:</p>
-            <p style="margin-top: 15px;">
-                <strong>البريد الإلكتروني:</strong> georgelzordoky@gmail.com<br>
-                <strong>رابط GitHub:</strong> github.com/ georgelzordoky-gif
-            </p>
-        </section>
-
+        <!-- Dark/Light Theme Toggle -->
+        <button id="theme-toggle" onclick="toggleTheme()" aria-label="Toggle Dark or Light Mode" class="w-9 h-9 rounded-lg flex items-center justify-center bg-white hover:bg-stone-100 dark:bg-zinc-900 dark:hover:bg-zinc-800 text-zinc-700 dark:text-yellow-400 border border-stone-200 dark:border-zinc-700 transition-all">
+          <i id="theme-icon" class="fa-solid fa-moon text-sm"></i>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <footer>
-        <p>جميع الحقوق محفوظة © 2026 جورج</p>
-    </footer>
+  <!-- Main Content Container -->
+  <main id="top" class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-8 print-container">
 
+    <!-- 1. HERO & EXECUTIVE HEADER SECTION -->
+    <section class="relative rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 p-6 sm:p-8 lg:p-10 shadow-sm print-card">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+        <!-- Left Identity Block -->
+        <div class="space-y-4 max-w-3xl">
+          <!-- Availability & Hybrid Status Badges -->
+          <div class="flex flex-wrap items-center gap-2 no-print">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-200 border border-stone-200 dark:border-zinc-700">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              Available for Senior IT &amp; Software Engineering Roles
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 border border-yellow-600/20">
+              <i class="fa-solid fa-layer-group text-[11px]"></i>
+              10+ Years IT + App Development
+            </span>
+          </div>
+
+          <!-- Name & Bilingual Arabic Title -->
+          <div>
+            <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+              <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-zinc-900 dark:text-white print-text-dark">
+                George Yehia Auop
+              </h1>
+              <span dir="rtl" class="font-arabic text-2xl sm:text-3xl font-bold text-yellow-700 dark:text-yellow-400 print-text-dark">
+                م. جورج يحيي
+              </span>
+            </div>
+            <p class="mt-2 text-lg sm:text-xl font-semibold text-zinc-700 dark:text-zinc-300 print-text-dark">
+              IT Infrastructure &amp; Systems Lead <span class="text-yellow-600 dark:text-yellow-400 mx-1">|</span> Full-Stack &amp; Mobile App Developer
+            </p>
+          </div>
+
+          <!-- Contact & Metadata Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 pt-1 text-xs sm:text-sm text-zinc-600 dark:text-zinc-300 print-text-muted">
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-location-dot text-yellow-700 dark:text-yellow-400 w-4 text-center"></i>
+              <span>Minya / Cairo, Egypt</span>
+            </div>
+            <a href="tel:+201277885176" class="flex items-center gap-2 hover:text-yellow-700 dark:hover:text-yellow-400 transition-colors">
+              <i class="fa-solid fa-phone text-yellow-700 dark:text-yellow-400 w-4 text-center"></i>
+              <span dir="ltr">+20 127 788 5176</span>
+            </a>
+            <a href="tel:+201226541899" class="flex items-center gap-2 hover:text-yellow-700 dark:hover:text-yellow-400 transition-colors">
+              <i class="fa-solid fa-mobile-screen text-yellow-700 dark:text-yellow-400 w-4 text-center"></i>
+              <span dir="ltr">+20 122 654 1899</span>
+            </a>
+            <a href="mailto:georgelzordoky@gmail.com" class="flex items-center gap-2 hover:text-yellow-700 dark:hover:text-yellow-400 transition-colors truncate">
+              <i class="fa-solid fa-envelope text-yellow-700 dark:text-yellow-400 w-4 text-center"></i>
+              <span class="truncate">georgelzordoky@gmail.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/George-yehia-b25687354" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 hover:text-yellow-700 dark:hover:text-yellow-400 transition-colors">
+              <i class="fa-brands fa-linkedin text-yellow-700 dark:text-yellow-400 w-4 text-center"></i>
+              <span>linkedin.com/in/George-yehia</span>
+            </a>
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-shield-halved text-yellow-700 dark:text-yellow-400 w-4 text-center"></i>
+              <span>Military Status: <strong class="text-zinc-900 dark:text-white">Final Exempted</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Quick-Action Card -->
+        <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0 no-print">
+          <a href="https://wa.me/201277885176?text=Hello%20Eng.%20George%2C%20I%20reviewed%20your%20Digital%20CV%20and%20Portfolio." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-5 py-3 rounded-xl bg-emerald-700 hover:bg-emerald-600 text-white font-semibold text-sm shadow-sm transition-all">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span>Message on WhatsApp</span>
+          </a>
+          <button onclick="shareCV()" class="inline-flex items-center justify-center gap-2.5 px-5 py-3 rounded-xl bg-stone-100 hover:bg-stone-200 dark:bg-zinc-800 dark:hover:bg-zinc-700 text-zinc-800 dark:text-zinc-100 font-semibold text-sm border border-stone-200 dark:border-zinc-700 transition-all">
+            <i class="fa-solid fa-paper-plane text-yellow-700 dark:text-yellow-400"></i>
+            <span>Share CV Link (Mobile)</span>
+          </button>
+          <button onclick="window.print()" class="inline-flex items-center justify-center gap-2.5 px-5 py-3 rounded-xl bg-zinc-900 hover:bg-zinc-800 dark:bg-yellow-500 dark:hover:bg-yellow-400 text-white dark:text-zinc-950 font-semibold text-sm transition-all">
+            <i class="fa-solid fa-print"></i>
+            <span>Download / Print PDF CV</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Interactive Domain Focus Filter Bar -->
+      <div class="mt-8 pt-6 border-t border-stone-200 dark:border-zinc-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4 no-print">
+        <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
+          <i class="fa-solid fa-sliders text-yellow-700 dark:text-yellow-400"></i>
+          <span>Interactive Portfolio View Filter:</span>
+        </div>
+        <div class="inline-flex p-1 rounded-xl bg-stone-100 dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 self-start sm:self-auto" role="tablist">
+          <button onclick="setDomainFilter('all')" id="filter-all" class="domain-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-zinc-900 dark:bg-yellow-500 text-white dark:text-zinc-950 shadow-sm transition-all">
+            All Experience (Hybrid)
+          </button>
+          <button onclick="setDomainFilter('software')" id="filter-software" class="domain-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-zinc-600 dark:text-zinc-300 hover:text-yellow-700 dark:hover:text-yellow-400 transition-all">
+            Software Development
+          </button>
+          <button onclick="setDomainFilter('it')" id="filter-it" class="domain-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-zinc-600 dark:text-zinc-300 hover:text-yellow-700 dark:hover:text-yellow-400 transition-all">
+            IT Infrastructure
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEY METRICS BAR -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 no-print">
+      <div class="rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 p-4 sm:p-5">
+        <div class="text-2xl sm:text-3xl font-extrabold text-yellow-700 dark:text-yellow-400">10+ Years</div>
+        <div class="text-xs sm:text-sm font-medium text-zinc-600 dark:text-zinc-400 mt-1">Enterprise IT &amp; Operations</div>
+      </div>
+      <div class="rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 p-4 sm:p-5">
+        <div class="text-2xl sm:text-3xl font-extrabold text-zinc-900 dark:text-white">25+ Branches</div>
+        <div class="text-xs sm:text-sm font-medium text-zinc-600 dark:text-zinc-400 mt-1">Regional Infrastructure Managed</div>
+      </div>
+      <div class="rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 p-4 sm:p-5">
+        <div class="text-2xl sm:text-3xl font-extrabold text-yellow-700 dark:text-yellow-400">500+ Users</div>
+        <div class="text-xs sm:text-sm font-medium text-zinc-600 dark:text-zinc-400 mt-1">Active Directory &amp; MDM Fleet</div>
+      </div>
+      <div class="rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 p-4 sm:p-5">
+        <div class="text-2xl sm:text-3xl font-extrabold text-zinc-900 dark:text-white">Full-Stack</div>
+        <div class="text-xs sm:text-sm font-medium text-zinc-600 dark:text-zinc-400 mt-1">Flutter Mobile, Python POS &amp; Web</div>
+      </div>
+    </section>
+
+    <!-- 2. PROFESSIONAL SUMMARY & CAREER OBJECTIVE -->
+    <section id="summary" class="rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 p-6 sm:p-8 shadow-sm print-card">
+      <div class="flex items-center gap-3 mb-4">
+        <div class="w-10 h-10 rounded-xl bg-yellow-500/10 border border-yellow-600/20 flex items-center justify-center text-yellow-700 dark:text-yellow-400 no-print">
+          <i class="fa-solid fa-user-tie text-lg"></i>
+        </div>
+        <div>
+          <h2 class="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-white print-text-dark">Professional Summary &amp; Career Objective</h2>
+          <p class="text-xs text-zinc-500 dark:text-zinc-400 no-print">Bridging Enterprise Infrastructure Reliability with Modern Software Engineering</p>
+        </div>
+      </div>
+
+      <div class="space-y-4 text-sm sm:text-base text-zinc-700 dark:text-zinc-300 leading-relaxed print-text-muted">
+        <p>
+          Results-driven <strong class="text-zinc-900 dark:text-white print-text-dark">IT Infrastructure &amp; Systems Lead</strong> and <strong class="text-yellow-700 dark:text-yellow-400 print-text-dark">Full-Stack &amp; Mobile Application Developer</strong> with over <strong class="text-zinc-900 dark:text-white print-text-dark">10 years of proven experience</strong> managing multi-branch enterprise IT infrastructure, FortiGate firewalls, VPN lease-line networks, Active Directory (500+ users), and regional facility operations across Upper Egypt.
+        </p>
+        <p>
+          Combining deep systems engineering with hands-on software development, I design, build, and deploy production-ready <strong class="text-zinc-900 dark:text-white print-text-dark">cross-platform mobile applications (Flutter, Dart, Firebase)</strong>, <strong class="text-zinc-900 dark:text-white print-text-dark">offline-first desktop POS/ERP software (Python, Tkinter)</strong>, and responsive web platforms. Seeking to leverage this rare dual expertise in a leadership or technical engineering role to streamline business operations, automate workflows, and deliver resilient software and infrastructure solutions.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. FEATURED SOFTWARE ENGINEERING PROJECTS -->
+    <section id="projects" data-domain="software" class="domain-section space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-yellow-500/10 border border-yellow-600/20 flex items-center justify-center text-yellow-700 dark:text-yellow-400 no-print">
+            <i class="fa-solid fa-code text-lg"></i>
+          </div>
+          <div>
+            <h2 class="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-white print-text-dark">Featured Software Engineering Projects</h2>
+            <p class="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400 no-print">Published Mobile Applications, Offline Desktop POS Systems &amp; Interactive Web Solutions</p>
+          </div>
+        </div>
+        <span class="text-xs font-semibold text-yellow-700 dark:text-yellow-400 no-print">Click any project for technical architecture details</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- Project 1: St. George Church Minya Mobile App (Google Play) -->
+        <article class="exec-card rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 hover:border-yellow-600/50 dark:hover:border-yellow-500/50 p-6 flex flex-col justify-between shadow-sm print-card">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="w-11 h-11 rounded-xl bg-stone-100 dark:bg-zinc-800 border border-stone-200 dark:border-zinc-700 flex items-center justify-center text-yellow-700 dark:text-yellow-400">
+                <i class="fa-brands fa-google-play text-xl"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 border border-yellow-600/20 print-badge">
+                Published on Google Play
+              </span>
+            </div>
+
+            <h3 class="text-lg font-bold text-zinc-900 dark:text-white mb-1 print-text-dark">
+              St. George Church Minya App
+            </h3>
+            <p dir="rtl" class="font-arabic text-sm font-bold text-yellow-700 dark:text-yellow-400 mb-2 print-text-dark">
+              تطبيق كنيسة مارجرجس بالمنيا
+            </p>
+            <p class="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed mb-4 print-text-muted">
+              Production mobile application published on Google Play, engineered with real-time cloud synchronization, dynamic remote feeds, and smooth Android performance across devices.
+            </p>
+
+            <!-- Tech Stack Badges -->
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-200 border border-stone-200 dark:border-zinc-700 print-badge">Flutter</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-200 border border-stone-200 dark:border-zinc-700 print-badge">Dart</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 border border-yellow-600/20 print-badge">Firebase Firestore</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-200 border border-stone-200 dark:border-zinc-700 print-badge">Google Play Store</span>
+            </div>
+          </div>
+
+          <div class="space-y-2 no-print">
+            <a href="https://play.google.com/store/apps/details?id=com.stgeorge.minia.san_george_minia" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-zinc-900 hover:bg-zinc-800 dark:bg-yellow-500 dark:hover:bg-yellow-400 text-white dark:text-zinc-950 font-semibold text-xs flex items-center justify-center gap-2 transition-all">
+              <i class="fa-brands fa-google-play text-sm"></i>
+              <span>Open on Google Play</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+            </a>
+
+            <button onclick="openProjectModal('church_app')" class="w-full py-2 px-4 rounded-xl bg-stone-100 hover:bg-stone-200 dark:bg-zinc-800 dark:hover:bg-zinc-700 text-zinc-800 dark:text-zinc-200 font-semibold text-xs flex items-center justify-center gap-2 border border-stone-200 dark:border-zinc-700 transition-colors">
+              <span>View Architecture &amp; Deployment Specs</span>
+              <i class="fa-solid fa-circle-info text-yellow-700 dark:text-yellow-400"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 2: "Max & Doma" POS & Inventory Management System -->
+        <article class="exec-card rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 hover:border-yellow-600/50 dark:hover:border-yellow-500/50 p-6 flex flex-col justify-between shadow-sm print-card">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="w-11 h-11 rounded-xl bg-stone-100 dark:bg-zinc-800 border border-stone-200 dark:border-zinc-700 flex items-center justify-center text-yellow-700 dark:text-yellow-400">
+                <i class="fa-solid fa-cash-register text-xl"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">
+                Desktop Retail ERP
+              </span>
+            </div>
+
+            <h3 class="text-lg font-bold text-zinc-900 dark:text-white mb-2 print-text-dark">
+              "Max &amp; Doma" POS &amp; Inventory System
+            </h3>
+
+            <!-- Clickable Thumbnail Preview -->
+            <div class="mb-3.5">
+              <button type="button" onclick="openImageLightbox('assets/max-doma.png', 'Max & Doma - نظام إدارة المبيعات والمخزون الشامل')" class="group relative block w-full h-32 rounded-xl overflow-hidden border border-stone-200 dark:border-zinc-700 bg-zinc-950 focus:outline-none focus:ring-2 focus:ring-yellow-500" title="Click to enlarge screenshot">
+                <img src="assets/max-doma.png" alt="Max & Doma POS & Inventory Management System Screenshot" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                <span class="absolute bottom-2 right-2 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-zinc-950/85 text-white text-[11px] font-semibold border border-white/15 backdrop-blur-sm no-print">
+                  <i class="fa-solid fa-magnifying-glass-plus text-yellow-400"></i>
+                  <span>Enlarge</span>
+                </span>
+              </button>
+            </div>
+
+            <p class="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed mb-4 print-text-muted">
+              Standalone offline-first Point-of-Sale, thermal invoicing, and stock tracking desktop application engineered and packaged for retail and computer shops. Ensures zero-downtime billing regardless of internet availability.
+            </p>
+
+            <!-- Tech Stack Badges -->
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 border border-yellow-600/20 print-badge">Python</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-200 border border-stone-200 dark:border-zinc-700 print-badge">Tkinter GUI</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-200 border border-stone-200 dark:border-zinc-700 print-badge">Offline-First Local DB</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-200 border border-stone-200 dark:border-zinc-700 print-badge">POS Invoicing</span>
+            </div>
+          </div>
+
+          <button onclick="openProjectModal('pos')" class="w-full py-2.5 px-4 rounded-xl bg-stone-100 hover:bg-stone-200 dark:bg-zinc-800 dark:hover:bg-zinc-700 text-zinc-800 dark:text-zinc-200 font-semibold text-xs flex items-center justify-center gap-2 border border-stone-200 dark:border-zinc-700 transition-colors no-print">
+            <span>View POS Features &amp; Database Design</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-yellow-700 dark:text-yellow-400"></i>
+          </button>
+        </article>
+
+        <!-- Project 3: Developer Portfolio & Interactive Web Solutions -->
+        <article class="exec-card rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 hover:border-yellow-600/50 dark:hover:border-yellow-500/50 p-6 flex flex-col justify-between shadow-sm print-card">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="w-11 h-11 rounded-xl bg-stone-100 dark:bg-zinc-800 border border-stone-200 dark:border-zinc-700 flex items-center justify-center text-yellow-700 dark:text-yellow-400">
+                <i class="fa-solid fa-globe text-xl"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">
+                Responsive Web
+              </span>
+            </div>
+
+            <h3 class="text-lg font-bold text-zinc-900 dark:text-white mb-2 print-text-dark">
+              Developer Portfolio &amp; Web Solutions
+            </h3>
+            <p class="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed mb-4 print-text-muted">
+              High-performance responsive web applications, interactive digital resumes, and cloud-hosted tools deployed on GitHub Pages. Engineered for instant mobile loading, WhatsApp preview compatibility, and clean UI/UX.
+            </p>
+
+            <!-- Tech Stack Badges -->
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-200 border border-stone-200 dark:border-zinc-700 print-badge">HTML5</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-200 border border-stone-200 dark:border-zinc-700 print-badge">CSS3 / Tailwind</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 border border-yellow-600/20 print-badge">JavaScript (ES6+)</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-200 border border-stone-200 dark:border-zinc-700 print-badge">GitHub Pages</span>
+            </div>
+          </div>
+
+          <button onclick="openProjectModal('web')" class="w-full py-2.5 px-4 rounded-xl bg-stone-100 hover:bg-stone-200 dark:bg-zinc-800 dark:hover:bg-zinc-700 text-zinc-800 dark:text-zinc-200 font-semibold text-xs flex items-center justify-center gap-2 border border-stone-200 dark:border-zinc-700 transition-colors no-print">
+            <span>View Web Engineering Highlights</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-yellow-700 dark:text-yellow-400"></i>
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. TECHNICAL SKILLS MATRIX -->
+    <section id="skills" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-yellow-500/10 border border-yellow-600/20 flex items-center justify-center text-yellow-700 dark:text-yellow-400 no-print">
+            <i class="fa-solid fa-microchip text-lg"></i>
+          </div>
+          <div>
+            <h2 class="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-white print-text-dark">Technical Skills Matrix</h2>
+            <p class="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400 no-print">Full-Stack App Development, Enterprise Networking &amp; Regional Operations</p>
+          </div>
+        </div>
+
+        <!-- Skill Category Filter Pills -->
+        <div class="flex flex-wrap gap-1.5 no-print">
+          <button onclick="filterSkills('all')" class="skill-tab active px-3 py-1.5 rounded-lg text-xs font-semibold bg-zinc-900 dark:bg-yellow-500 text-white dark:text-zinc-950 transition-all">All Categories</button>
+          <button onclick="filterSkills('dev')" class="skill-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-200/80 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:text-yellow-700 dark:hover:text-yellow-400 transition-all">Software &amp; Apps</button>
+          <button onclick="filterSkills('infra')" class="skill-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-200/80 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:text-yellow-700 dark:hover:text-yellow-400 transition-all">IT &amp; Networking</button>
+          <button onclick="filterSkills('ops')" class="skill-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-200/80 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:text-yellow-700 dark:hover:text-yellow-400 transition-all">Creative &amp; Ops</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <!-- Category 1: Software & App Development -->
+        <div data-skill-cat="dev" class="skill-card rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 p-6 space-y-4 print-card">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+              <span class="w-8 h-8 rounded-lg bg-yellow-500/10 text-yellow-700 dark:text-yellow-400 flex items-center justify-center"><i class="fa-solid fa-laptop-code"></i></span>
+              <h3 class="font-bold text-base text-zinc-900 dark:text-white print-text-dark">Software &amp; App Development</h3>
+            </div>
+            <span class="text-xs font-bold text-yellow-700 dark:text-yellow-400 no-print">12 Skills</span>
+          </div>
+
+          <!-- Key Proficiency Bars -->
+          <div class="space-y-2.5 pt-1 no-print">
+            <div>
+              <div class="flex justify-between text-xs font-medium mb-1 text-zinc-700 dark:text-zinc-300">
+                <span>Flutter, Dart &amp; Mobile Deployment</span>
+                <span class="text-yellow-700 dark:text-yellow-400 font-semibold">90%</span>
+              </div>
+              <div class="h-1.5 w-full bg-stone-200 dark:bg-zinc-800 rounded-full overflow-hidden">
+                <div class="h-full bg-yellow-600 dark:bg-yellow-500 rounded-full" style="width: 90%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-medium mb-1 text-zinc-700 dark:text-zinc-300">
+                <span>Python, Tkinter &amp; Offline-First DBs</span>
+                <span class="text-yellow-700 dark:text-yellow-400 font-semibold">92%</span>
+              </div>
+              <div class="h-1.5 w-full bg-stone-200 dark:bg-zinc-800 rounded-full overflow-hidden">
+                <div class="h-full bg-yellow-600 dark:bg-yellow-500 rounded-full" style="width: 92%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-medium mb-1 text-zinc-700 dark:text-zinc-300">
+                <span>HTML5, CSS3, JavaScript &amp; REST/JSON</span>
+                <span class="text-yellow-700 dark:text-yellow-400 font-semibold">88%</span>
+              </div>
+              <div class="h-1.5 w-full bg-stone-200 dark:bg-zinc-800 rounded-full overflow-hidden">
+                <div class="h-full bg-yellow-600 dark:bg-yellow-500 rounded-full" style="width: 88%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Tags -->
+          <div class="flex flex-wrap gap-1.5 pt-2">
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 border border-yellow-600/20 print-badge">Flutter</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 border border-yellow-600/20 print-badge">Dart</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 border border-yellow-600/20 print-badge">Python</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">Tkinter</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">HTML5 &amp; CSS3</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">JavaScript</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">Firebase Cloud Firestore</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">Git &amp; GitHub</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">Codemagic CI/CD</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">Offline-First SQLite/Local DBs</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">REST / JSON Feeds</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">ADB Debugging</span>
+          </div>
+        </div>
+
+        <!-- Category 2: IT Infrastructure & Networking -->
+        <div data-skill-cat="infra" class="skill-card rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 p-6 space-y-4 print-card">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+              <span class="w-8 h-8 rounded-lg bg-yellow-500/10 text-yellow-700 dark:text-yellow-400 flex items-center justify-center"><i class="fa-solid fa-server"></i></span>
+              <h3 class="font-bold text-base text-zinc-900 dark:text-white print-text-dark">IT Infrastructure &amp; Networking</h3>
+            </div>
+            <span class="text-xs font-bold text-yellow-700 dark:text-yellow-400 no-print">10+ Yrs</span>
+          </div>
+
+          <!-- Key Proficiency Bars -->
+          <div class="space-y-2.5 pt-1 no-print">
+            <div>
+              <div class="flex justify-between text-xs font-medium mb-1 text-zinc-700 dark:text-zinc-300">
+                <span>Active Directory, GPO &amp; Windows Server</span>
+                <span class="text-yellow-700 dark:text-yellow-400 font-semibold">98%</span>
+              </div>
+              <div class="h-1.5 w-full bg-stone-200 dark:bg-zinc-800 rounded-full overflow-hidden">
+                <div class="h-full bg-yellow-600 dark:bg-yellow-500 rounded-full" style="width: 98%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-medium mb-1 text-zinc-700 dark:text-zinc-300">
+                <span>FortiGate Firewall, VPN &amp; ISP (WE)</span>
+                <span class="text-yellow-700 dark:text-yellow-400 font-semibold">95%</span>
+              </div>
+              <div class="h-1.5 w-full bg-stone-200 dark:bg-zinc-800 rounded-full overflow-hidden">
+                <div class="h-full bg-yellow-600 dark:bg-yellow-500 rounded-full" style="width: 95%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-medium mb-1 text-zinc-700 dark:text-zinc-300">
+                <span>MDM (MobileIron/Scalefusion) &amp; CCTV/Avaya</span>
+                <span class="text-yellow-700 dark:text-yellow-400 font-semibold">94%</span>
+              </div>
+              <div class="h-1.5 w-full bg-stone-200 dark:bg-zinc-800 rounded-full overflow-hidden">
+                <div class="h-full bg-yellow-600 dark:bg-yellow-500 rounded-full" style="width: 94%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Tags -->
+          <div class="flex flex-wrap gap-1.5 pt-2">
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 border border-yellow-600/20 print-badge">Active Directory &amp; GPO (500+ Users)</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 border border-yellow-600/20 print-badge">FortiGate Firewall</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 border border-yellow-600/20 print-badge">VPN &amp; ISP Management (WE)</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">Active/Passive Network Infrastructure</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">CCTV / NVR / DVR Systems</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">Avaya IP Telephony</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">MDM (MobileIron &amp; Scalefusion)</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">Windows Server / 10 / 11</span>
+          </div>
+        </div>
+
+        <!-- Category 3: Creative & Operations -->
+        <div data-skill-cat="ops" class="skill-card rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 p-6 space-y-4 print-card">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+              <span class="w-8 h-8 rounded-lg bg-yellow-500/10 text-yellow-700 dark:text-yellow-400 flex items-center justify-center"><i class="fa-solid fa-diagram-project"></i></span>
+              <h3 class="font-bold text-base text-zinc-900 dark:text-white print-text-dark">Creative &amp; Operations</h3>
+            </div>
+            <span class="text-xs font-bold text-yellow-700 dark:text-yellow-400 no-print">Leadership</span>
+          </div>
+
+          <!-- Key Proficiency Bars -->
+          <div class="space-y-2.5 pt-1 no-print">
+            <div>
+              <div class="flex justify-between text-xs font-medium mb-1 text-zinc-700 dark:text-zinc-300">
+                <span>Multi-Branch IT &amp; Facility Management</span>
+                <span class="text-yellow-700 dark:text-yellow-400 font-semibold">96%</span>
+              </div>
+              <div class="h-1.5 w-full bg-stone-200 dark:bg-zinc-800 rounded-full overflow-hidden">
+                <div class="h-full bg-yellow-600 dark:bg-yellow-500 rounded-full" style="width: 96%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-medium mb-1 text-zinc-700 dark:text-zinc-300">
+                <span>Asset Tracking &amp; HR/Finance Coordination</span>
+                <span class="text-yellow-700 dark:text-yellow-400 font-semibold">95%</span>
+              </div>
+              <div class="h-1.5 w-full bg-stone-200 dark:bg-zinc-800 rounded-full overflow-hidden">
+                <div class="h-full bg-yellow-600 dark:bg-yellow-500 rounded-full" style="width: 95%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-medium mb-1 text-zinc-700 dark:text-zinc-300">
+                <span>Adobe Photoshop &amp; Media Production</span>
+                <span class="text-yellow-700 dark:text-yellow-400 font-semibold">85%</span>
+              </div>
+              <div class="h-1.5 w-full bg-stone-200 dark:bg-zinc-800 rounded-full overflow-hidden">
+                <div class="h-full bg-yellow-600 dark:bg-yellow-500 rounded-full" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Tags -->
+          <div class="flex flex-wrap gap-1.5 pt-2">
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 border border-yellow-600/20 print-badge">IT &amp; Facility Management</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 border border-yellow-600/20 print-badge">Asset &amp; Inventory Tracking</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">Cross-functional Coordination (HR &amp; Finance)</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">Adobe Photoshop</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">Vendor &amp; ISP SLA Management</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">Live Streaming &amp; Display Systems</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROFESSIONAL EXPERIENCE TIMELINE -->
+    <section id="experience" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-yellow-500/10 border border-yellow-600/20 flex items-center justify-center text-yellow-700 dark:text-yellow-400 no-print">
+            <i class="fa-solid fa-briefcase text-lg"></i>
+          </div>
+          <div>
+            <h2 class="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-white print-text-dark">Professional Experience Timeline</h2>
+            <p class="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400 no-print">Click any role header to expand or collapse detailed responsibilities</p>
+          </div>
+        </div>
+        <button onclick="toggleAllExperience()" id="toggle-all-exp-btn" class="self-start sm:self-auto px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-200/80 dark:bg-zinc-800 hover:text-yellow-700 dark:hover:text-yellow-400 text-zinc-700 dark:text-zinc-300 transition-colors no-print">
+          Collapse / Expand All
+        </button>
+      </div>
+
+      <div class="relative space-y-4 before:absolute before:inset-y-2 before:left-5 sm:before:left-6 before:w-0.5 before:bg-stone-300 dark:before:bg-zinc-700 no-print-line">
+
+        <!-- Role 1: Freelance Software & Mobile Application Developer -->
+        <div data-domain="software" class="domain-item relative pl-12 sm:pl-16">
+          <span class="absolute left-3.5 sm:left-4.5 top-6 w-3.5 h-3.5 rounded-full bg-yellow-600 dark:bg-yellow-500 ring-4 ring-[#fafaf9] dark:ring-[#111113] no-print"></span>
+          <div class="rounded-2xl bg-white dark:bg-[#18181b] border border-yellow-600/40 dark:border-yellow-500/30 p-5 sm:p-6 shadow-sm print-card">
+            <button onclick="toggleExpCard(this)" class="w-full text-left flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="text-lg font-bold text-zinc-900 dark:text-white print-text-dark">Freelance Software &amp; Mobile Application Developer</h3>
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 print-badge">Software Engineering</span>
+                </div>
+                <p class="text-sm font-medium text-yellow-700 dark:text-yellow-400 mt-0.5">Independent / Client Solutions | Remote &amp; On-site</p>
+              </div>
+              <div class="flex items-center gap-3 self-start sm:self-center">
+                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 border border-yellow-600/20 print-badge">2024 – Present</span>
+                <i class="fa-solid fa-chevron-down text-zinc-400 transition-transform duration-200 rotate-180 no-print"></i>
+              </div>
+            </button>
+            <div class="exp-details mt-4 pt-4 border-t border-stone-100 dark:border-zinc-800 text-sm text-zinc-600 dark:text-zinc-300 space-y-2 print-text-muted">
+              <ul class="list-disc list-inside space-y-1.5">
+                <li>Architecting and developing cross-platform <strong class="text-zinc-900 dark:text-white">Android &amp; iOS mobile applications</strong> using Flutter, Dart, Firebase Cloud Firestore, and dynamic GitHub-hosted JSON feeds.</li>
+                <li>Managing end-to-end app release pipelines, including <strong class="text-zinc-900 dark:text-white">Google Play Console</strong> closed testing tracks and cloud iOS compilation via <strong class="text-zinc-900 dark:text-white">Codemagic CI/CD</strong>.</li>
+                <li>Designed and built the standalone <strong class="text-zinc-900 dark:text-white">"Max &amp; Doma" POS &amp; Inventory Management System</strong> (Python, Tkinter, offline-first local database) for retail and computer shops.</li>
+                <li>Developing fast, mobile-first interactive web applications and digital portfolios hosted on GitHub Pages.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 2: CIT Technical Support | Wasela Finance -->
+        <div data-domain="it" class="domain-item relative pl-12 sm:pl-16">
+          <span class="absolute left-3.5 sm:left-4.5 top-6 w-3.5 h-3.5 rounded-full bg-yellow-600 dark:bg-yellow-500 ring-4 ring-[#fafaf9] dark:ring-[#111113] no-print"></span>
+          <div class="rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 p-5 sm:p-6 shadow-sm print-card">
+            <button onclick="toggleExpCard(this)" class="w-full text-left flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="text-lg font-bold text-zinc-900 dark:text-white print-text-dark">CIT Technical Support &amp; Regional Admin Lead</h3>
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 print-badge">IT &amp; Operations</span>
+                </div>
+                <p class="text-sm font-medium text-yellow-700 dark:text-yellow-400 mt-0.5">Wasela Finance | Upper Egypt (25 Branches)</p>
+              </div>
+              <div class="flex items-center gap-3 self-start sm:self-center">
+                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 border border-yellow-600/20 print-badge">August 2024 – Present</span>
+                <i class="fa-solid fa-chevron-down text-zinc-400 transition-transform duration-200 rotate-180 no-print"></i>
+              </div>
+            </button>
+            <div class="exp-details mt-4 pt-4 border-t border-stone-100 dark:border-zinc-800 text-sm text-zinc-600 dark:text-zinc-300 space-y-2 print-text-muted">
+              <ul class="list-disc list-inside space-y-1.5">
+                <li>Provide comprehensive IT technical support and full administrative operations management across <strong class="text-zinc-900 dark:text-white">25 branches in Upper Egypt</strong>.</li>
+                <li>Direct daily branch facility operations, IT asset tracking, inventory audits, and cross-functional coordination with Head Office <strong class="text-zinc-900 dark:text-white">HR &amp; Finance</strong> departments.</li>
+                <li>Coordinate with ISP providers (<strong class="text-zinc-900 dark:text-white">WE</strong>) to maintain high-availability <strong class="text-zinc-900 dark:text-white">VPN lease-line connectivity</strong> between all regional branches and HQ.</li>
+                <li>Administer enterprise corporate email accounts via <strong class="text-zinc-900 dark:text-white">Orange Mail</strong>, design/maintain active &amp; passive network cabling, and oversee NVR/DVR CCTV security systems.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 3: CIT Technical Support | Basata Microfinance / Vitas Egypt -->
+        <div data-domain="it" class="domain-item relative pl-12 sm:pl-16">
+          <span class="absolute left-3.5 sm:left-4.5 top-6 w-3.5 h-3.5 rounded-full bg-zinc-400 dark:bg-zinc-600 ring-4 ring-[#fafaf9] dark:ring-[#111113] no-print"></span>
+          <div class="rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 p-5 sm:p-6 shadow-sm print-card">
+            <button onclick="toggleExpCard(this)" class="w-full text-left flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="text-lg font-bold text-zinc-900 dark:text-white print-text-dark">CIT Technical Support Specialist</h3>
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 print-badge">Enterprise IT</span>
+                </div>
+                <p class="text-sm font-medium text-zinc-600 dark:text-zinc-400 mt-0.5">Basata Microfinance / Vitas Egypt | Beni Suef to Aswan</p>
+              </div>
+              <div class="flex items-center gap-3 self-start sm:self-center">
+                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">Feb 2020 – July 2024</span>
+                <i class="fa-solid fa-chevron-down text-zinc-400 transition-transform duration-200 rotate-180 no-print"></i>
+              </div>
+            </button>
+            <div class="exp-details mt-4 pt-4 border-t border-stone-100 dark:border-zinc-800 text-sm text-zinc-600 dark:text-zinc-300 space-y-2 print-text-muted">
+              <ul class="list-disc list-inside space-y-1.5">
+                <li>Administered <strong class="text-zinc-900 dark:text-white">Active Directory accounts and Group Policies (GPO) for 500+ enterprise users</strong> across branches stretching from Beni Suef to Aswan.</li>
+                <li>Resolved <strong class="text-zinc-900 dark:text-white">18+ daily support tickets</strong> covering hardware, software, Windows Server/Client OS, printers, and core banking/microfinance enterprise applications.</li>
+                <li>Configured and maintained <strong class="text-zinc-900 dark:text-white">FortiGate Firewall</strong> appliances, inter-branch VPN tunnels, and <strong class="text-zinc-900 dark:text-white">Avaya Central IP Telephone</strong> systems.</li>
+                <li>Managed enterprise Android tablet fleets via Mobile Device Management (MDM) platforms (<strong class="text-zinc-900 dark:text-white">MobileIron &amp; Scalefusion</strong>) and collaborated directly with software development teams during high-load rollouts.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 4: Previous Roles (2012 – 2020) -->
+        <div data-domain="it" class="domain-item relative pl-12 sm:pl-16">
+          <span class="absolute left-3.5 sm:left-4.5 top-6 w-3.5 h-3.5 rounded-full bg-zinc-400 dark:bg-zinc-600 ring-4 ring-[#fafaf9] dark:ring-[#111113] no-print"></span>
+          <div class="rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 p-5 sm:p-6 shadow-sm print-card">
+            <button onclick="toggleExpCard(this)" class="w-full text-left flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <h3 class="text-lg font-bold text-zinc-900 dark:text-white print-text-dark">Business Examination, Financial Review &amp; Data Operations</h3>
+                <p class="text-sm font-medium text-zinc-600 dark:text-zinc-400 mt-0.5">Kermina Company &amp; Refee Company</p>
+              </div>
+              <div class="flex items-center gap-3 self-start sm:self-center">
+                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-stone-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-stone-200 dark:border-zinc-700 print-badge">2012 – 2020</span>
+                <i class="fa-solid fa-chevron-down text-zinc-400 transition-transform duration-200 rotate-180 no-print"></i>
+              </div>
+            </button>
+            <div class="exp-details mt-4 pt-4 border-t border-stone-100 dark:border-zinc-800 text-sm text-zinc-600 dark:text-zinc-300 space-y-2 print-text-muted">
+              <ul class="list-disc list-inside space-y-1.5">
+                <li><strong class="text-zinc-900 dark:text-white">Business Examination Specialist | Kermina Company (Nov 2018 – Jan 2020):</strong> Conducted field business inspections, operational audits, and financial evaluation reports for management.</li>
+                <li><strong class="text-zinc-900 dark:text-white">Reviewer | Refee Company (Oct 2017 – Oct 2018):</strong> Audited financial and operational transactions, ensuring 100% ledger and record accuracy.</li>
+                <li><strong class="text-zinc-900 dark:text-white">Payment Technician / Teller | Refee Company (May 2013 – Sep 2017):</strong> Processed high-volume daily customer payments and maintained daily financial reconciliation reports.</li>
+                <li><strong class="text-zinc-900 dark:text-white">Data Entry Specialist | Refee Company (Feb 2012 – Apr 2013):</strong> Managed and maintained operational databases with high speed and accuracy.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. CERTIFICATIONS, LANGUAGES & CORE COMPETENCIES -->
+    <section id="certifications" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <!-- Certifications Card -->
+      <div class="rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 p-6 space-y-4 print-card">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-yellow-500/10 border border-yellow-600/20 flex items-center justify-center text-yellow-700 dark:text-yellow-400 no-print">
+            <i class="fa-solid fa-certificate text-lg"></i>
+          </div>
+          <h2 class="text-xl font-bold text-zinc-900 dark:text-white print-text-dark">Certifications &amp; Technical Training</h2>
+        </div>
+        <ul class="space-y-3 text-sm text-zinc-700 dark:text-zinc-300 print-text-muted">
+          <li class="flex items-center gap-3 p-3 rounded-xl bg-stone-50 dark:bg-zinc-900/80 border border-stone-200/80 dark:border-zinc-800">
+            <i class="fa-solid fa-network-wired text-yellow-700 dark:text-yellow-400"></i>
+            <span class="font-semibold">CCNA Certification (Cisco Certified Network Associate)</span>
+          </li>
+          <li class="flex items-center gap-3 p-3 rounded-xl bg-stone-50 dark:bg-zinc-900/80 border border-stone-200/80 dark:border-zinc-800">
+            <i class="fa-solid fa-shield-virus text-yellow-700 dark:text-yellow-400"></i>
+            <span class="font-semibold">FortiGate Firewall Administration &amp; Security Training</span>
+          </li>
+          <li class="flex items-center gap-3 p-3 rounded-xl bg-stone-50 dark:bg-zinc-900/80 border border-stone-200/80 dark:border-zinc-800">
+            <i class="fa-brands fa-html5 text-yellow-700 dark:text-yellow-400"></i>
+            <span class="font-semibold">HTML5, CSS3 &amp; JavaScript Web Development Certifications</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Languages & Core Strengths Card -->
+      <div class="rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-800 p-6 flex flex-col justify-between space-y-5 print-card">
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-yellow-500/10 border border-yellow-600/20 flex items-center justify-center text-yellow-700 dark:text-yellow-400 no-print">
+              <i class="fa-solid fa-language text-lg"></i>
+            </div>
+            <h2 class="text-xl font-bold text-zinc-900 dark:text-white print-text-dark">Languages &amp; Core Strengths</h2>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div class="p-3.5 rounded-xl bg-stone-50 dark:bg-zinc-900/80 border border-stone-200/80 dark:border-zinc-800">
+              <div class="text-xs text-zinc-500 dark:text-zinc-400">Arabic</div>
+              <div class="text-base font-bold text-zinc-900 dark:text-white mt-0.5 print-text-dark">Native (اللغة الأم)</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-stone-50 dark:bg-zinc-900/80 border border-stone-200/80 dark:border-zinc-800">
+              <div class="text-xs text-zinc-500 dark:text-zinc-400">English</div>
+              <div class="text-base font-bold text-zinc-900 dark:text-white mt-0.5 print-text-dark">Good (Technical &amp; Business)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-yellow-500/5 dark:bg-yellow-500/10 border border-yellow-600/20 text-xs sm:text-sm text-zinc-700 dark:text-zinc-200 print-text-muted">
+          <strong class="text-yellow-700 dark:text-yellow-400 block mb-1">Why Hire This Hybrid Profile?</strong>
+          Rare combination of 10+ years keeping 25+ enterprise branches online 24/7 and the software engineering ability to build custom mobile apps, POS software, and web tools from scratch.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-stone-200 dark:border-zinc-800 bg-white dark:bg-[#0d0d0f] py-8 mt-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left">
+        <p class="text-sm font-bold text-zinc-900 dark:text-white">
+          George Yehia Auop <span class="font-arabic text-yellow-700 dark:text-yellow-400 ml-1">(م. جورج يحيي)</span>
+        </p>
+        <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-0.5">
+          Last Updated: December 2026 • Minya / Cairo, Egypt
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-3 no-print">
+        <a href="https://wa.me/201277885176?text=Hello%20Eng.%20George%2C%20I%20saw%20your%20Digital%20CV." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-emerald-700 hover:bg-emerald-600 text-white text-xs font-bold shadow-sm transition-all">
+          <i class="fa-brands fa-whatsapp text-base"></i>
+          <span>WhatsApp: +201277885176</span>
+        </a>
+        <button onclick="shareCV()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-stone-100 hover:bg-stone-200 dark:bg-zinc-800 dark:hover:bg-zinc-700 text-zinc-800 dark:text-zinc-200 border border-stone-200 dark:border-zinc-700 text-xs font-bold transition-all">
+          <i class="fa-solid fa-share-nodes text-yellow-700 dark:text-yellow-400"></i>
+          <span>Share CV</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAILS MODAL -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm no-print" onclick="if(event.target === this) closeProjectModal()">
+    <div class="w-full max-w-lg rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-700 p-6 sm:p-7 shadow-2xl space-y-4 transform transition-all">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="modal-badge" class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-yellow-500/10 text-yellow-800 dark:text-yellow-400 mb-1.5">Project Details</span>
+          <h3 id="modal-title" class="text-xl font-bold text-zinc-900 dark:text-white">Project Title</h3>
+        </div>
+        <button onclick="closeProjectModal()" class="w-8 h-8 rounded-lg bg-stone-100 dark:bg-zinc-800 text-zinc-500 hover:text-zinc-900 dark:hover:text-white flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <p id="modal-desc" class="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed"></p>
+      <div class="space-y-2">
+        <div class="text-xs font-bold uppercase tracking-wider text-zinc-400">Key Engineering Highlights</div>
+        <ul id="modal-bullets" class="list-disc list-inside text-sm text-zinc-700 dark:text-zinc-200 space-y-1.5"></ul>
+      </div>
+      <div id="modal-tags" class="flex flex-wrap gap-1.5 pt-2"></div>
+      <div id="modal-action" class="pt-3 flex items-center justify-end gap-2"></div>
+    </div>
+  </div>
+
+  <!-- IMAGE LIGHTBOX MODAL (FOR MAX & DOMA SCREENSHOT) -->
+  <div id="image-lightbox" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-md no-print" onclick="if(event.target === this) closeImageLightbox()">
+    <div class="w-full max-w-4xl rounded-2xl bg-white dark:bg-[#18181b] border border-stone-200 dark:border-zinc-700 p-4 sm:p-6 shadow-2xl space-y-3">
+      <div class="flex items-center justify-between gap-3">
+        <h3 id="lightbox-caption" class="text-sm sm:text-base font-bold text-zinc-900 dark:text-white">Screenshot Preview</h3>
+        <button onclick="closeImageLightbox()" aria-label="Close Image Preview" class="w-9 h-9 rounded-lg bg-stone-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 hover:text-yellow-700 dark:hover:text-yellow-400 flex items-center justify-center transition-colors">
+          <i class="fa-solid fa-xmark text-base"></i>
+        </button>
+      </div>
+      <div class="rounded-xl overflow-hidden bg-zinc-950 border border-zinc-800 flex items-center justify-center max-h-[75vh]">
+        <img id="lightbox-img" src="" alt="Enlarged Preview" class="max-w-full max-h-[75vh] object-contain" />
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE APPLICATION LOGIC -->
+  <script>
+    // 1. Theme Management (Dark / Light Toggle)
+    function toggleTheme() {
+      const html = document.documentElement;
+      const icon = document.getElementById('theme-icon');
+      if (html.classList.contains('dark')) {
+        html.classList.remove('dark');
+        icon.classList.remove('fa-sun');
+        icon.classList.add('fa-moon');
+        localStorage.setItem('cv-theme', 'light');
+      } else {
+        html.classList.add('dark');
+        icon.classList.remove('fa-moon');
+        icon.classList.add('fa-sun');
+        localStorage.setItem('cv-theme', 'dark');
+      }
+    }
+
+    // Initialize saved theme preference on load (Default: Light Mode)
+(function initTheme() {
+  const saved = localStorage.getItem('cv-theme');
+  const icon = document.getElementById('theme-icon');
+  if (saved === 'dark') {
+    document.documentElement.classList.add('dark');
+    if (icon) {
+      icon.classList.remove('fa-moon');
+      icon.classList.add('fa-sun');
+    }
+  }
+})();
+
+    // 2. Custom Toast Banner
+    let toastTimeout;
+    function showToast(message, isSuccess = true) {
+      const toast = document.getElementById('toast-notification');
+      const msgEl = document.getElementById('toast-message');
+      const iconEl = document.getElementById('toast-icon');
+
+      msgEl.textContent = message;
+      iconEl.className = isSuccess
+        ? 'fa-solid fa-circle-check text-yellow-400 text-base'
+        : 'fa-solid fa-circle-info text-zinc-300 text-base';
+
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3200);
+    }
+
+    // 3. Mobile-Ready Share & Clipboard Fallback
+    async function shareCV() {
+      const shareData = {
+        title: 'George Yehia Auop | Digital CV & Portfolio',
+        text: 'Check out the Digital CV & Portfolio of Eng. George Yehia Auop (م. جورج يحيي) - IT Infrastructure Lead & Full-Stack / Mobile App Developer:',
+        url: window.location.href
+      };
+
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          showToast('CV shared successfully!');
+          return;
+        } catch (err) {
+          if (err.name === 'AbortError') return;
+        }
+      }
+
+      try {
+        const tempInput = document.createElement('input');
+        tempInput.value = window.location.href;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        tempInput.setSelectionRange(0, 99999);
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast('CV link copied! Ready to paste in WhatsApp.');
+      } catch (e) {
+        showToast('Ready to share: ' + window.location.href, false);
+      }
+    }
+
+    // 4. Interactive Domain Filter (All / Software / IT Infrastructure)
+    function setDomainFilter(domain) {
+      document.querySelectorAll('.domain-btn').forEach(btn => {
+        btn.className = 'domain-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-zinc-600 dark:text-zinc-300 hover:text-yellow-700 dark:hover:text-yellow-400 transition-all';
+      });
+      const activeBtn = document.getElementById('filter-' + domain);
+      if (activeBtn) {
+        activeBtn.className = 'domain-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-zinc-900 dark:bg-yellow-500 text-white dark:text-zinc-950 shadow-sm transition-all';
+      }
+
+      document.querySelectorAll('.domain-section, .domain-item').forEach(el => {
+        const itemDomain = el.getAttribute('data-domain');
+        if (domain === 'all' || itemDomain === domain) {
+          el.classList.remove('hidden');
+        } else {
+          el.classList.add('hidden');
+        }
+      });
+
+      if (domain === 'software') filterSkills('dev');
+      else if (domain === 'it') filterSkills('infra');
+      else filterSkills('all');
+    }
+
+    // 5. Skill Matrix Category Filter
+    function filterSkills(category) {
+      document.querySelectorAll('.skill-tab').forEach(tab => {
+        tab.className = 'skill-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-200/80 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:text-yellow-700 dark:hover:text-yellow-400 transition-all';
+      });
+      const clicked = Array.from(document.querySelectorAll('.skill-tab')).find(btn =>
+        btn.getAttribute('onclick').includes(`'${category}'`)
+      );
+      if (clicked) {
+        clicked.className = 'skill-tab active px-3 py-1.5 rounded-lg text-xs font-semibold bg-zinc-900 dark:bg-yellow-500 text-white dark:text-zinc-950 transition-all';
+      }
+
+      document.querySelectorAll('.skill-card').forEach(card => {
+        const cat = card.getAttribute('data-skill-cat');
+        if (category === 'all' || cat === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // 6. Collapsible Experience Cards
+    function toggleExpCard(btnEl) {
+      const card = btnEl.closest('.print-card');
+      const details = card.querySelector('.exp-details');
+      const chevron = btnEl.querySelector('.fa-chevron-down');
+      if (details.classList.contains('hidden')) {
+        details.classList.remove('hidden');
+        chevron.classList.add('rotate-180');
+      } else {
+        details.classList.add('hidden');
+        chevron.classList.remove('rotate-180');
+      }
+    }
+
+    let allExpanded = true;
+    function toggleAllExperience() {
+      allExpanded = !allExpanded;
+      document.querySelectorAll('#experience .exp-details').forEach(d => {
+        if (allExpanded) d.classList.remove('hidden');
+        else d.classList.add('hidden');
+      });
+      document.querySelectorAll('#experience .fa-chevron-down').forEach(icon => {
+        if (allExpanded) icon.classList.add('rotate-180');
+        else icon.classList.remove('rotate-180');
+      });
+    }
+
+    // 7. Project Architecture Details Modal
+    const projectSpecs = {
+      church_app: {
+        badge: 'Google Play Published Mobile App',
+        title: 'St. George Church Minya App (تطبيق كنيسة مارجرجس بالمنيا)',
+        desc: 'A production mobile application engineered with Flutter and Dart, published on Google Play with cloud-backed content delivery and responsive UI across Android screen sizes.',
+        bullets: [
+          'Built with Flutter & Dart for smooth cross-screen layouts and responsive performance.',
+          'Integrated Firebase Cloud Firestore and structured remote feeds for timely updates.',
+          'Tested, signed, and published to Google Play Console with release management workflows.'
+        ],
+        tags: ['Flutter', 'Dart', 'Firebase Firestore', 'Google Play Console', 'Android'],
+        storeUrl: 'https://play.google.com/store/apps/details?id=com.stgeorge.minia.san_george_minia'
+      },
+      pos: {
+        badge: 'Standalone Desktop ERP & POS',
+        title: '"Max & Doma" POS & Inventory Management System',
+        desc: 'A fast, reliable, offline-first desktop Point-of-Sale and warehouse management software custom-engineered and packaged for retail stores and computer shops.',
+        bullets: [
+          'Built with Python and a responsive Tkinter desktop interface tailored for rapid cashier checkout and inventory management.',
+          'Local offline-first database architecture guaranteeing continuous operation without internet dependency.',
+          'Includes sales & inventory tracking, invoices, expenses, suppliers, warranty tracking, and profits/revenue reports.',
+          'Packaged as a standalone Windows executable for seamless deployment on retail POS terminals.'
+        ],
+        tags: ['Python', 'Tkinter', 'Offline-First Local DB', 'Retail POS', 'Inventory Control', 'Windows Packaging']
+      },
+      web: {
+        badge: 'Modern Responsive Web Engineering',
+        title: 'Developer Portfolio & Interactive Web Solutions',
+        desc: 'Custom web applications and interactive digital CV platforms built with clean semantic HTML5, Tailwind CSS, and modern JavaScript.',
+        bullets: [
+          'Mobile-first responsive architecture optimized for instant opening when shared via WhatsApp, LinkedIn, or QR codes.',
+          'Includes dedicated A4 executive print stylesheets so recruiters can save a clean PDF resume in one tap.',
+          'Deployed via Git and GitHub Pages with high Lighthouse performance and accessibility scores.'
+        ],
+        tags: ['HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript ES6+', 'GitHub Pages', 'Responsive UI/UX']
+      }
+    };
+
+    function openProjectModal(key) {
+      const data = projectSpecs[key];
+      if (!data) return;
+      document.getElementById('modal-badge').textContent = data.badge;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-desc').textContent = data.desc;
+
+      const bulletsEl = document.getElementById('modal-bullets');
+      bulletsEl.innerHTML = data.bullets.map(b => `<li>${b}</li>`).join('');
+
+      const tagsEl = document.getElementById('modal-tags');
+      tagsEl.innerHTML = data.tags.map(t => `<span class="px-2.5 py-1 rounded-md text-xs font-medium bg-stone-100 dark:bg-zinc-800 text-yellow-800 dark:text-yellow-400 border border-stone-200 dark:border-zinc-700">${t}</span>`).join('');
+
+      const actionEl = document.getElementById('modal-action');
+      const storeBtnHtml = data.storeUrl
+        ? `<a href="${data.storeUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-lg bg-zinc-900 hover:bg-zinc-800 dark:bg-zinc-800 dark:hover:bg-zinc-700 text-white font-bold text-xs inline-flex items-center gap-2 transition-colors"><i class="fa-brands fa-google-play text-yellow-400"></i><span>Open Google Play</span></a>`
+        : '';
+      actionEl.innerHTML = `${storeBtnHtml}<button onclick="closeProjectModal()" class="px-5 py-2.5 rounded-lg bg-zinc-900 hover:bg-zinc-800 dark:bg-yellow-500 dark:hover:bg-yellow-400 text-white dark:text-zinc-950 font-bold text-xs transition-colors">Close Details</button>`;
+
+      const modal = document.getElementById('project-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById('project-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // 8. Lightbox Image Zoom Modal
+    function openImageLightbox(src, caption = 'Preview') {
+      const lightbox = document.getElementById('image-lightbox');
+      const img = document.getElementById('lightbox-img');
+      const cap = document.getElementById('lightbox-caption');
+      img.src = src;
+      img.alt = caption;
+      cap.textContent = caption;
+      lightbox.classList.remove('hidden');
+      lightbox.classList.add('flex');
+    }
+
+    function closeImageLightbox() {
+      const lightbox = document.getElementById('image-lightbox');
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+    }
+
+    // Close modals with Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeProjectModal();
+        closeImageLightbox();
+      }
+    });
+  </script>
 </body>
 </html>
